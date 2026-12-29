@@ -1,0 +1,1417 @@
+{
+ "components": [
+  {
+   "id": "e_airlid",
+   "name": "Air box lid",
+   "desc": "The upper half of the air filter housing. Cleaned air leaves through the spigot at its front right corner and goes down the ribbed hose to the throttle. It lifts off after two screws at the front are undone.",
+   "specs": [
+    [
+     "Position",
+     "Left of centre, against the bulkhead"
+    ],
+    [
+     "Fixing",
+     "2 Torx T25 screws at the front edge"
+    ],
+    [
+     "Outlet bore",
+     "63 mm",
+     "e"
+    ]
+   ],
+   "ex": [
+    -160,
+    -60,
+    560
+   ],
+   "layer": "bay",
+   "shell": true,
+   "parts": [
+    {
+     "mesh": "e_lid",
+     "mat": "plas"
+    },
+    {
+     "mesh": "e_lidscrew",
+     "mat": "zinc"
+    },
+    {
+     "mesh": "e_hoseclamp",
+     "mat": "zinc"
+    }
+   ]
+  },
+  {
+   "id": "e_airfilter",
+   "name": "Air filter element",
+   "desc": "A flat panel of pleated paper in a rubber frame. Air comes up through it from the tray below, so dirt stays on the underside.",
+   "specs": [
+    [
+     "Type",
+     "Flat pleated panel"
+    ],
+    [
+     "Size",
+     "152 x 230 x 30 mm",
+     "e"
+    ],
+    [
+     "Pleats",
+     "26 as modelled",
+     "e"
+    ]
+   ],
+   "ex": [
+    -160,
+    -60,
+    430
+   ],
+   "layer": "bay",
+   "shell": false,
+   "parts": [
+    {
+     "mesh": "e_fframe",
+     "mat": "rub"
+    },
+    {
+     "mesh": "e_pleats",
+     "mat": "filt"
+    }
+   ]
+  },
+  {
+   "id": "e_airbox",
+   "name": "Air box tray and control unit carrier",
+   "desc": "The lower half of the air filter housing. The same moulding carries the engine control unit on its left side. Two feet press into rubber mounts at the bulkhead and one bolt holds the front left corner.",
+   "specs": [
+    [
+     "Front fixing",
+     "1 bolt, 10 mm hexagon"
+    ],
+    [
+     "Rear fixing",
+     "2 pins in rubber mounts"
+    ],
+    [
+     "Tilt toward the front",
+     "8 degrees",
+     "e"
+    ]
+   ],
+   "ex": [
+    -160,
+    -60,
+    310
+   ],
+   "layer": "bay",
+   "shell": false,
+   "parts": [
+    {
+     "mesh": "e_tray",
+     "mat": "plas"
+    },
+    {
+     "mesh": "e_traybolt",
+     "mat": "zinc"
+    }
+   ]
+  },
+  {
+   "id": "e_snorkel",
+   "name": "Intake duct and resonator",
+   "desc": "A scoop in the panel above the radiator takes in cool air on the driver's side. An S-shaped tube brings it down beside the throttle hose and up into the air box tray. The box on its side quietens the intake.",
+   "specs": [
+    [
+     "Route",
+     "Scoop above the radiator to the bottom of the air box"
+    ],
+    [
+     "Tube diameter",
+     "66 mm",
+     "e"
+    ]
+   ],
+   "ex": [
+    -330,
+    520,
+    360
+   ],
+   "layer": "bay",
+   "shell": false,
+   "parts": [
+    {
+     "mesh": "e_stube",
+     "mat": "plas"
+    },
+    {
+     "mesh": "e_scoop",
+     "mat": "plas"
+    },
+    {
+     "mesh": "e_sclamp",
+     "mat": "zinc"
+    }
+   ]
+  },
+  {
+   "id": "e_ecu",
+   "name": "Engine control unit",
+   "desc": "The computer that runs fuel, spark and the electric throttle. It stands upright on the left side of the air box with its two large plugs on top. The engine loom leaves forward through a folded rubber boot.",
+   "specs": [
+    [
+     "Type",
+     "Siemens EMS2000"
+    ],
+    [
+     "Main plugs",
+     "2, one with 81 pins"
+    ],
+    [
+     "Plug locks",
+     "Slide forward and rearward"
+    ],
+    [
+     "Case size",
+     "34 x 194 x 112 mm",
+     "e"
+    ]
+   ],
+   "ex": [
+    -420,
+    -40,
+    420
+   ],
+   "layer": "bay",
+   "shell": false,
+   "parts": [
+    {
+     "mesh": "e_ecucase",
+     "mat": "alud"
+    },
+    {
+     "mesh": "e_ecuplug",
+     "mat": "plas"
+    },
+    {
+     "mesh": "e_ecuboot",
+     "mat": "rub"
+    }
+   ]
+  },
+  {
+   "id": "e_ecucover",
+   "name": "Control unit cover",
+   "desc": "A narrow ribbed cover over the control unit and its plugs. Squeezing two tabs releases it.",
+   "specs": [
+    [
+     "Fixing",
+     "2 clip tabs"
+    ]
+   ],
+   "ex": [
+    -420,
+    -40,
+    580
+   ],
+   "layer": "bay",
+   "shell": true,
+   "parts": [
+    {
+     "mesh": "e_ecucov",
+     "mat": "plas"
+    }
+   ]
+  },
+  {
+   "id": "e_fusebox",
+   "name": "Engine bay fuse and relay box",
+   "desc": "Holds the large link fuses, small blade fuses and relays for circuits under the bonnet. It sits between the control unit and the left strut tower. The exact order of fuses here is a representation, not a wiring reference.",
+   "specs": [
+    [
+     "Position",
+     "Left side of the engine bay"
+    ],
+    [
+     "Shown inside",
+     "6 link fuses, 20 blade fuses, 7 relays and modules",
+     "e"
+    ],
+    [
+     "Main feed",
+     "From the jump-start terminal",
+     "e"
+    ]
+   ],
+   "ex": [
+    -640,
+    -40,
+    420
+   ],
+   "layer": "bay",
+   "shell": false,
+   "parts": [
+    {
+     "mesh": "e_fbase",
+     "mat": "plas"
+    },
+    {
+     "mesh": "e_lkred",
+     "mat": "e_red"
+    },
+    {
+     "mesh": "e_lkblue",
+     "mat": "e_blue"
+    },
+    {
+     "mesh": "e_lkgrn",
+     "mat": "e_green"
+    },
+    {
+     "mesh": "e_fs0",
+     "mat": "e_red"
+    },
+    {
+     "mesh": "e_fs1",
+     "mat": "e_blue"
+    },
+    {
+     "mesh": "e_fs2",
+     "mat": "e_yellow"
+    },
+    {
+     "mesh": "e_fs3",
+     "mat": "e_green"
+    },
+    {
+     "mesh": "e_rl0",
+     "mat": "e_relay"
+    },
+    {
+     "mesh": "e_rl1",
+     "mat": "e_yellow"
+    },
+    {
+     "mesh": "e_rl2",
+     "mat": "plas"
+    },
+    {
+     "mesh": "e_fstud",
+     "mat": "brass"
+    }
+   ]
+  },
+  {
+   "id": "e_fuselid",
+   "name": "Fuse box lid",
+   "desc": "The clip-on lid that keeps spray out of the fuse and relay box.",
+   "specs": [
+    [
+     "Fixing",
+     "Clips at front and rear",
+     "e"
+    ]
+   ],
+   "ex": [
+    -640,
+    -40,
+    570
+   ],
+   "layer": "bay",
+   "shell": true,
+   "parts": [
+    {
+     "mesh": "e_flid",
+     "mat": "plas"
+    }
+   ]
+  },
+  {
+   "id": "e_loom_engine",
+   "name": "Engine wiring loom",
+   "desc": "Ribbed tubes carry the engine's wires from the control unit. One branch runs along the fuel rail to the four injectors and on to the camshaft sensor. The other drops past the throttle to the crankshaft sensor, alternator and air conditioning compressor.",
+   "specs": [
+    [
+     "Connectors shown",
+     "4 injectors, coil, throttle, alternator, compressor clutch, front oxygen sensor"
+    ],
+    [
+     "Routing",
+     "Shown in simplified form",
+     "e"
+    ]
+   ],
+   "ex": [
+    -140,
+    420,
+    470
+   ],
+   "layer": "bay",
+   "shell": false,
+   "parts": [
+    {
+     "mesh": "e_leng",
+     "mat": "e_loom"
+    },
+    {
+     "mesh": "e_linj",
+     "mat": "e_loom"
+    }
+   ]
+  },
+  {
+   "id": "e_loom_body",
+   "name": "Body wiring loom",
+   "desc": "Runs from the fuse box to the front of the car and along the panel over the radiator, feeding the lamps, horns, fan and bonnet switches. A second trunk goes through the bulkhead to the cabin.",
+   "specs": [
+    [
+     "Connectors shown",
+     "2 lamp units, 2 horns, fan, 2 bonnet switches"
+    ],
+    [
+     "Routing",
+     "Shown in simplified form",
+     "e"
+    ]
+   ],
+   "ex": [
+    -420,
+    330,
+    560
+   ],
+   "layer": "bay",
+   "shell": false,
+   "parts": [
+    {
+     "mesh": "e_lfront",
+     "mat": "e_loom"
+    },
+    {
+     "mesh": "e_lbody",
+     "mat": "e_loom"
+    },
+    {
+     "mesh": "e_lbr",
+     "mat": "rub"
+    },
+    {
+     "mesh": "e_lplug",
+     "mat": "plas"
+    },
+    {
+     "mesh": "e_lclip",
+     "mat": "plas"
+    }
+   ]
+  },
+  {
+   "id": "e_poscable",
+   "name": "Positive cable and jump-start terminal",
+   "desc": "The battery is at the back of the car, so one long heavy cable brings its current forward. It ends at a covered stud beside the air box, which is also the place to connect jump leads. Short cables go on from there to the starter and alternator.",
+   "specs": [
+    [
+     "Jump-start stud",
+     "Black box between air box and steering reservoir"
+    ],
+    [
+     "Underfloor route",
+     "Right of the exhaust tunnel",
+     "e"
+    ],
+    [
+     "Cable outside diameter",
+     "15 mm",
+     "e"
+    ]
+   ],
+   "ex": [
+    60,
+    -560,
+    430
+   ],
+   "layer": "bay",
+   "shell": false,
+   "parts": [
+    {
+     "mesh": "e_jbox",
+     "mat": "plas"
+    },
+    {
+     "mesh": "e_jstud",
+     "mat": "brass"
+    },
+    {
+     "mesh": "e_pcab",
+     "mat": "e_red"
+    },
+    {
+     "mesh": "e_scab",
+     "mat": "e_red"
+    },
+    {
+     "mesh": "e_acab",
+     "mat": "e_red"
+    },
+    {
+     "mesh": "e_cboot",
+     "mat": "rub"
+    }
+   ]
+  },
+  {
+   "id": "e_battery",
+   "name": "Battery",
+   "desc": "On the Cooper S the supercharger and its plumbing leave no room under the bonnet, so the battery sits in a well under the boot floor. A strap holds it down and a small tube leads its gas out below the car. A box at its right end holds one large main fuse.",
+   "specs": [
+    [
+     "Position",
+     "Luggage compartment, under the floor mat"
+    ],
+    [
+     "Main fuse",
+     "250 A"
+    ],
+    [
+     "Voltage",
+     "12 V"
+    ],
+    [
+     "Case size",
+     "278 x 175 x 190 mm",
+     "e"
+    ],
+    [
+     "Exact place in the well",
+     "Estimated from photos",
+     "e"
+    ]
+   ],
+   "ex": [
+    0,
+    -700,
+    520
+   ],
+   "layer": "bay",
+   "shell": false,
+   "parts": [
+    {
+     "mesh": "e_bcase",
+     "mat": "e_batt"
+    },
+    {
+     "mesh": "e_blid",
+     "mat": "e_batt"
+    },
+    {
+     "mesh": "e_bpost",
+     "mat": "e_lead"
+    },
+    {
+     "mesh": "e_bclp",
+     "mat": "brass"
+    },
+    {
+     "mesh": "e_bcln",
+     "mat": "brass"
+    },
+    {
+     "mesh": "e_btray",
+     "mat": "plas"
+    },
+    {
+     "mesh": "e_bstrap",
+     "mat": "dark"
+    },
+    {
+     "mesh": "e_bsbolt",
+     "mat": "zinc"
+    },
+    {
+     "mesh": "e_bneg",
+     "mat": "rub"
+    },
+    {
+     "mesh": "e_bpos",
+     "mat": "e_red"
+    },
+    {
+     "mesh": "e_bfuse",
+     "mat": "e_red"
+    },
+    {
+     "mesh": "e_bvent",
+     "mat": "e_clear"
+    }
+   ]
+  },
+  {
+   "id": "e_earth",
+   "name": "Engine earth strap",
+   "desc": "The engine sits on rubber, so it needs its own return path for current. This strap joins the mount arm at the belt end to the car's body.",
+   "specs": [
+    [
+     "Position",
+     "Passenger-side engine mount"
+    ],
+    [
+     "Bolt",
+     "13 mm hexagon"
+    ]
+   ],
+   "ex": [
+    620,
+    120,
+    420
+   ],
+   "layer": "bay",
+   "shell": false,
+   "parts": [
+    {
+     "mesh": "e_earth",
+     "mat": "cop"
+    },
+    {
+     "mesh": "e_earthl",
+     "mat": "zinc"
+    }
+   ]
+  },
+  {
+   "id": "e_starter",
+   "name": "Starter motor",
+   "desc": "A Bosch motor bolted behind the engine beside the clutch housing. The solenoid beside it pushes a small gear into the toothed ring on the flywheel, then switches the motor on. A sheet shield keeps exhaust heat off it.",
+   "specs": [
+    [
+     "Position",
+     "Rear of the engine, bell housing end"
+    ],
+    [
+     "Part number",
+     "0 001 106 018"
+    ],
+    [
+     "Pinion",
+     "10 teeth",
+     "e"
+    ],
+    [
+     "Ring gear",
+     "118 teeth",
+     "e"
+    ],
+    [
+     "Turns of the motor gear per engine turn",
+     "11.8",
+     "e"
+    ],
+    [
+     "Solenoid stud nut",
+     "Tightened to 85 Nm in the workshop text, which may be a misprint for a smaller figure"
+    ]
+   ],
+   "ex": [
+    -60,
+    -460,
+    -120
+   ],
+   "layer": "bay",
+   "shell": false,
+   "parts": [
+    {
+     "mesh": "e_smot",
+     "mat": "dark"
+    },
+    {
+     "mesh": "e_snose",
+     "mat": "alu"
+    },
+    {
+     "mesh": "e_spin",
+     "mat": "steel"
+    },
+    {
+     "mesh": "e_ssol",
+     "mat": "zinc"
+    },
+    {
+     "mesh": "e_scap",
+     "mat": "plas"
+    },
+    {
+     "mesh": "e_sstud",
+     "mat": "cop"
+    },
+    {
+     "mesh": "e_sbolt",
+     "mat": "zinc"
+    },
+    {
+     "mesh": "e_sshield",
+     "mat": "e_foil"
+    }
+   ]
+  },
+  {
+   "id": "e_crank",
+   "name": "Crankshaft sensor",
+   "desc": "Reads the toothed wheel on the crankshaft through the front wall of the block. The gap left by missing teeth tells the control unit where the pistons are.",
+   "specs": [
+    [
+     "Position",
+     "Front of the block, gearbox end, low down"
+    ],
+    [
+     "Fixing",
+     "1 bolt and an O-ring"
+    ],
+    [
+     "Exact height",
+     "18 mm below the crank axis",
+     "e"
+    ]
+   ],
+   "ex": [
+    -120,
+    420,
+    -160
+   ],
+   "layer": "bay",
+   "shell": false,
+   "parts": [
+    {
+     "mesh": "e_crk",
+     "mat": "plas"
+    },
+    {
+     "mesh": "e_crkp",
+     "mat": "nylon"
+    },
+    {
+     "mesh": "e_crkb",
+     "mat": "zinc"
+    }
+   ]
+  },
+  {
+   "id": "e_cam",
+   "name": "Camshaft sensor",
+   "desc": "Watches a plate behind the camshaft chain wheel at the belt end of the head. With the crankshaft sensor it tells the control unit which cylinder fires next.",
+   "specs": [
+    [
+     "Position",
+     "Belt end of the cylinder head, by the engine mount"
+    ],
+    [
+     "Type",
+     "Hall effect"
+    ],
+    [
+     "Exact place on the head",
+     "Estimated",
+     "e"
+    ]
+   ],
+   "ex": [
+    560,
+    60,
+    330
+   ],
+   "layer": "bay",
+   "shell": false,
+   "parts": [
+    {
+     "mesh": "e_cam",
+     "mat": "plas"
+    },
+    {
+     "mesh": "e_camp",
+     "mat": "zinc"
+    }
+   ]
+  },
+  {
+   "id": "e_lambda",
+   "name": "Oxygen sensors",
+   "desc": "Two heated probes in the exhaust. The front one, ahead of the main catalyst, lets the control unit trim the mixture. The rear one checks that the catalyst is working.",
+   "specs": [
+    [
+     "Number",
+     "2"
+    ],
+    [
+     "Front sensor plug",
+     "Beside the jump-start box"
+    ],
+    [
+     "Hexagon",
+     "22 mm",
+     "e"
+    ]
+   ],
+   "ex": [
+    -120,
+    -420,
+    -330
+   ],
+   "layer": "bay",
+   "shell": false,
+   "parts": [
+    {
+     "mesh": "e_o2a",
+     "mat": "steel"
+    },
+    {
+     "mesh": "e_o2b",
+     "mat": "steel"
+    },
+    {
+     "mesh": "e_o2al",
+     "mat": "nylon"
+    },
+    {
+     "mesh": "e_o2ap",
+     "mat": "plas"
+    },
+    {
+     "mesh": "e_o2bl",
+     "mat": "nylon"
+    },
+    {
+     "mesh": "e_o2bp",
+     "mat": "plas"
+    }
+   ]
+  },
+  {
+   "id": "e_horns",
+   "name": "Horns",
+   "desc": "Two disc horns with folded trumpets. The low note is on the passenger side and the high note on the driver's side of US cars.",
+   "specs": [
+    [
+     "Number",
+     "2, low and high"
+    ],
+    [
+     "Low note",
+     "Right (passenger) side"
+    ],
+    [
+     "High note",
+     "Left (driver) side"
+    ],
+    [
+     "Exact place behind the bumper",
+     "Estimated",
+     "e"
+    ]
+   ],
+   "ex": [
+    0,
+    760,
+    -240
+   ],
+   "layer": "bay",
+   "shell": false,
+   "parts": [
+    {
+     "mesh": "e_hcup",
+     "mat": "zinc"
+    },
+    {
+     "mesh": "e_hbody",
+     "mat": "plas"
+    },
+    {
+     "mesh": "e_hbr",
+     "mat": "zinc"
+    },
+    {
+     "mesh": "e_hplug",
+     "mat": "plas"
+    }
+   ]
+  },
+  {
+   "id": "e_washer",
+   "name": "Washer reservoir, pump and jets",
+   "desc": "A tall, thin tank hidden behind the right front wheel arch. Only its blue cap shows, at the back corner of the bonnet opening. The pump at the bottom sends fluid through a hose to the windscreen jets.",
+   "specs": [
+    [
+     "Position",
+     "Right side, behind the wheel arch"
+    ],
+    [
+     "Outline",
+     "About 580 x 580 mm with the neck, 38 mm thick"
+    ],
+    [
+     "Jet position",
+     "Estimated",
+     "e"
+    ],
+    [
+     "Hose route",
+     "Estimated",
+     "e"
+    ]
+   ],
+   "ex": [
+    760,
+    -260,
+    160
+   ],
+   "layer": "bay",
+   "shell": false,
+   "parts": [
+    {
+     "mesh": "e_wtank",
+     "mat": "e_clear"
+    },
+    {
+     "mesh": "e_wcap",
+     "mat": "e_blue"
+    },
+    {
+     "mesh": "e_wpump",
+     "mat": "plas"
+    },
+    {
+     "mesh": "e_wgrom",
+     "mat": "rub"
+    },
+    {
+     "mesh": "e_whose",
+     "mat": "rub"
+    },
+    {
+     "mesh": "e_wjet",
+     "mat": "plas"
+    }
+   ]
+  },
+  {
+   "id": "e_mount_r",
+   "name": "Belt-end engine mount",
+   "desc": "A fluid-filled rubber mount on the right front rail carries the belt end of the engine. A cast aluminium arm reaches over the belt and bolts to the end of the cylinder head. The fluid inside damps slow, large movements at idle.",
+   "specs": [
+    [
+     "Type",
+     "Hydraulic"
+    ],
+    [
+     "Position",
+     "Right rail, ahead of the strut tower"
+    ],
+    [
+     "Can diameter",
+     "90 mm",
+     "e"
+    ]
+   ],
+   "ex": [
+    560,
+    60,
+    120
+   ],
+   "layer": "bay",
+   "shell": false,
+   "parts": [
+    {
+     "mesh": "e_mrcan",
+     "mat": "alud"
+    },
+    {
+     "mesh": "e_mrrub",
+     "mat": "rub"
+    },
+    {
+     "mesh": "e_mrstud",
+     "mat": "zinc"
+    },
+    {
+     "mesh": "e_mrarm",
+     "mat": "alu"
+    },
+    {
+     "mesh": "e_mrbolt",
+     "mat": "zinc"
+    },
+    {
+     "mesh": "e_mrseat",
+     "mat": "dark"
+    }
+   ]
+  },
+  {
+   "id": "e_mount_g",
+   "name": "Gearbox mount",
+   "desc": "A round rubber bush in a cast housing bolted to the end of the gearbox. A second bracket ties it to the left rail and the strut tower.",
+   "specs": [
+    [
+     "Gearbox side",
+     "4 bolts"
+    ],
+    [
+     "Bush diameter",
+     "78 mm",
+     "e"
+    ],
+    [
+     "Bracket shape",
+     "Simplified from photos",
+     "e"
+    ]
+   ],
+   "ex": [
+    -560,
+    20,
+    120
+   ],
+   "layer": "bay",
+   "shell": false,
+   "parts": [
+    {
+     "mesh": "e_mghouse",
+     "mat": "alu"
+    },
+    {
+     "mesh": "e_mgrub",
+     "mat": "rub"
+    },
+    {
+     "mesh": "e_mgbody",
+     "mat": "alu"
+    },
+    {
+     "mesh": "e_mgbolt",
+     "mat": "zinc"
+    }
+   ]
+  },
+  {
+   "id": "e_torquearm",
+   "name": "Lower torque arm",
+   "desc": "The engine hangs from two high mounts, so drive torque tries to swing its bottom forward and back. This arm ties the sump area to the front subframe. It has a small bush at the engine and a large one at the subframe.",
+   "specs": [
+    [
+     "Engine plate",
+     "4 bolts"
+    ],
+    [
+     "Length between bushes",
+     "155 mm",
+     "e"
+    ],
+    [
+     "Large bush",
+     "62 mm",
+     "e"
+    ]
+   ],
+   "ex": [
+    120,
+    -320,
+    -420
+   ],
+   "layer": "bay",
+   "shell": false,
+   "parts": [
+    {
+     "mesh": "e_taarm",
+     "mat": "alu"
+    },
+    {
+     "mesh": "e_tarub",
+     "mat": "rub"
+    },
+    {
+     "mesh": "e_tabr",
+     "mat": "forge"
+    },
+    {
+     "mesh": "e_tabolt",
+     "mat": "zinc"
+    },
+    {
+     "mesh": "e_taslv",
+     "mat": "steel"
+    }
+   ]
+  },
+  {
+   "id": "e_crash",
+   "name": "Front crash carrier",
+   "desc": "The aluminium beam behind the bumper cover. In a light knock it spreads the force to both front rails through short boxes that crush.",
+   "specs": [
+    [
+     "Material",
+     "Aluminium"
+    ],
+    [
+     "Upper edge",
+     "Row of round holes"
+    ],
+    [
+     "Width",
+     "About 1.18 m over the rings",
+     "e"
+    ]
+   ],
+   "ex": [
+    0,
+    900,
+    0
+   ],
+   "layer": "bay",
+   "shell": false,
+   "parts": [
+    {
+     "mesh": "e_beam",
+     "mat": "e_ali"
+    },
+    {
+     "mesh": "e_bends",
+     "mat": "e_ali"
+    },
+    {
+     "mesh": "e_bbolt",
+     "mat": "zinc"
+    }
+   ]
+  },
+  {
+   "id": "e_panel",
+   "name": "Front panel and radiator support",
+   "desc": "One black plastic frame holds the radiator, condenser and fan and reaches out to the front lamps. It can slide forward on two long bolts to give access to the front of the engine. The rubber strip on top seals against the bonnet.",
+   "specs": [
+    [
+     "Material",
+     "Plastic moulding"
+    ],
+    [
+     "Service position",
+     "Slides forward on two M8 bolts"
+    ],
+    [
+     "Opening",
+     "About 690 x 440 mm",
+     "e"
+    ]
+   ],
+   "ex": [
+    0,
+    650,
+    90
+   ],
+   "layer": "bay",
+   "shell": false,
+   "parts": [
+    {
+     "mesh": "e_panel",
+     "mat": "plas"
+    },
+    {
+     "mesh": "e_cowl",
+     "mat": "plas"
+    },
+    {
+     "mesh": "e_cseal",
+     "mat": "rub"
+    },
+    {
+     "mesh": "e_pbolt",
+     "mat": "zinc"
+    }
+   ]
+  },
+  {
+   "id": "e_latch",
+   "name": "Bonnet latches and cable",
+   "desc": "The bonnet is held at both front corners, so there are two latches. One lever in the driver's footwell pulls a cable that splits in two. A small yellow tab at the left latch releases the safety catch.",
+   "specs": [
+    [
+     "Latches",
+     "2, left and right"
+    ],
+    [
+     "Release",
+     "Cable from the driver's footwell"
+    ],
+    [
+     "Cable route",
+     "Estimated",
+     "e"
+    ]
+   ],
+   "ex": [
+    -200,
+    560,
+    430
+   ],
+   "layer": "bay",
+   "shell": false,
+   "parts": [
+    {
+     "mesh": "e_ltbox",
+     "mat": "zinc"
+    },
+    {
+     "mesh": "e_ltstay",
+     "mat": "dark"
+    },
+    {
+     "mesh": "e_ltclaw",
+     "mat": "steel"
+    },
+    {
+     "mesh": "e_lttab",
+     "mat": "e_yellow"
+    },
+    {
+     "mesh": "e_ltspr",
+     "mat": "spring"
+    },
+    {
+     "mesh": "e_bcable",
+     "mat": "rub"
+    },
+    {
+     "mesh": "e_blever",
+     "mat": "plas"
+    }
+   ]
+  },
+  {
+   "id": "e_gasstruts",
+   "name": "Bonnet gas struts",
+   "desc": "Two gas-filled struts, one on each side, hold the bonnet open, so there is no prop rod. They are shown folded, as with the bonnet closed.",
+   "specs": [
+    [
+     "Number",
+     "2"
+    ],
+    [
+     "Closed length",
+     "346 mm",
+     "e"
+    ]
+   ],
+   "ex": [
+    0,
+    -120,
+    760
+   ],
+   "layer": "bay",
+   "shell": false,
+   "parts": [
+    {
+     "mesh": "e_gtube",
+     "mat": "dark"
+    },
+    {
+     "mesh": "e_grod",
+     "mat": "steel"
+    },
+    {
+     "mesh": "e_gball",
+     "mat": "zinc"
+    }
+   ]
+  },
+  {
+   "id": "e_heatshield",
+   "name": "Exhaust heat shields",
+   "desc": "Thin bright sheets between the exhaust and its neighbours. One folds over the back of the manifold. The other lines the bulkhead so heat does not soak into the cabin.",
+   "specs": [
+    [
+     "Material",
+     "Aluminium sheet",
+     "e"
+    ],
+    [
+     "Bulkhead sheet outline",
+     "Estimated",
+     "e"
+    ]
+   ],
+   "ex": [
+    0,
+    -560,
+    120
+   ],
+   "layer": "bay",
+   "shell": false,
+   "parts": [
+    {
+     "mesh": "e_mshield",
+     "mat": "e_foil"
+    },
+    {
+     "mesh": "e_msbolt",
+     "mat": "zinc"
+    },
+    {
+     "mesh": "e_wshield",
+     "mat": "e_foil"
+    },
+    {
+     "mesh": "e_wsnut",
+     "mat": "zinc"
+    }
+   ]
+  }
+ ],
+ "assemblies": [
+  {
+   "id": "e_airintake",
+   "name": "Air intake and engine computer",
+   "cam": [
+    [
+     -330,
+     120,
+     310
+    ],
+    128,
+    38,
+    1250
+   ],
+   "c": [
+    "e_airlid",
+    "e_airfilter",
+    "e_airbox",
+    "e_snorkel",
+    "e_ecu",
+    "e_ecucover"
+   ]
+  },
+  {
+   "id": "e_electrics",
+   "name": "Electrical system",
+   "cam": [
+    [
+     -140,
+     60,
+     250
+    ],
+    120,
+    35,
+    2100
+   ],
+   "c": [
+    "e_fusebox",
+    "e_fuselid",
+    "e_loom_engine",
+    "e_loom_body",
+    "e_poscable",
+    "e_battery",
+    "e_earth",
+    "e_starter",
+    "e_crank",
+    "e_cam",
+    "e_lambda",
+    "e_horns"
+   ]
+  },
+  {
+   "id": "e_mounts",
+   "name": "Engine mounts",
+   "cam": [
+    [
+     -80,
+     -40,
+     80
+    ],
+    60,
+    28,
+    1900
+   ],
+   "c": [
+    "e_mount_r",
+    "e_mount_g",
+    "e_torquearm"
+   ]
+  }
+ ],
+ "materials": {
+  "e_red": [
+   11740702,
+   0,
+   0.5,
+   0.02,
+   0.5
+  ],
+  "e_blue": [
+   2843320,
+   0,
+   0.45,
+   0.02,
+   0.4
+  ],
+  "e_yellow": [
+   14922266,
+   0,
+   0.45,
+   0.02,
+   0.4
+  ],
+  "e_green": [
+   3968837,
+   0,
+   0.45,
+   0.02,
+   0.4
+  ],
+  "e_relay": [
+   3356219,
+   0,
+   0.55,
+   0.03,
+   0.5
+  ],
+  "e_loom": [
+   1776671,
+   0,
+   0.72,
+   0.04,
+   0.6
+  ],
+  "e_batt": [
+   2303531,
+   0,
+   0.5,
+   0.05,
+   0.6
+  ],
+  "e_lead": [
+   9277846,
+   0.7,
+   0.5,
+   0.03,
+   0.5
+  ],
+  "e_clear": [
+   15330269,
+   0,
+   0.45,
+   0.03,
+   0.5,
+   {
+    "opacity": 0.72
+   }
+  ],
+  "e_foil": [
+   13225425,
+   0.9,
+   0.38,
+   0.12,
+   0.7
+  ],
+  "e_ali": [
+   12567753,
+   0.85,
+   0.42,
+   0.05,
+   0.6
+  ]
+ },
+ "flows": []
+}
