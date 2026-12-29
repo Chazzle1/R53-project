@@ -1,8 +1,12 @@
 # Cooper S, inside out
 
+**[Open the live model](https://claude.ai/artifact/Ptv7GCAXWK82Q3hBjbxX6Y)**
+
+[![Cutaway of the engine and gearbox, showing the pistons, valves and gears](images/2%20Engine%20cutaway.png)](https://claude.ai/artifact/Ptv7GCAXWK82Q3hBjbxX6Y)
+
 Interactive 3D model of the R53 Cooper S engine (Tritec W11), Getrag six-speed gearbox and engine bay.
 
-Live page: https://claude.ai/artifact/Ptv7GCAXWK82Q3hBjbxX6Y
+Rev it, shift through the gears, cut it open, explode it, and click any part to see what it does. Hold W to rev, E to upshift, Q to downshift.
 
 | Folder | What it holds |
 |---|---|
@@ -22,3 +26,9 @@ Then open http://localhost:8000. It needs an internet connection, because three.
 `cad/README.md` explains how to edit a part and put it into the app. Most of the original scripts that generated the parts were lost; 104 of 148 engine and gearbox parts have been rebuilt so far. The engine bay parts exist only as meshes.
 
 Some positions and specs are estimated. Do not use this as a repair reference.
+
+## License
+
+The code is under the [MIT License](LICENSE). The 3D models, part data and pictures are under [CC BY 4.0](LICENSE-MODELS.md).
+
+This is a fan project. It is not affiliated with, endorsed by or sponsored by MINI or BMW. Their names are used only to say which car the model shows.
